@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#25356f">
+  <title>Tokur Program</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div class="brand-mark">TP</div>
+      <div class="brand">
+        <h1>Tokur Program</h1>
+        <p>Günlerini planla, notlarını kaydet.</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <h2>Yeni plan ekle</h2>
+      <form id="planForm">
+        <label for="personName">İsmin</label>
+        <input id="personName" type="text" maxlength="40" placeholder="İsmini yaz" required>
+
+        <label for="planDate">Gün seç</label>
+        <input id="planDate" type="date" required>
+
+        <label for="planText">O gün ne yapacaksın?</label>
+        <textarea id="planText" rows="4" maxlength="1000" placeholder="Planını buraya yaz..." required></textarea>
+
+        <button type="submit">Kaydet</button>
+        <p class="status" id="status" role="status"></p>
+      </form>
+    </section>
+
+    <section class="panel saved-panel">
+      <div class="saved-heading">
+        <div>
+          <h2>Kayıtlı planlar</h2>
+          <p>Kaydettiğin günleri ve notları burada görebilirsin.</p>
+        </div>
+        <span class="count" id="planCount">0 kayıt</span>
+      </div>
+      <label for="filterDate">Belirli bir günü göster (isteğe bağlı)</label>
+      <input id="filterDate" type="date">
+      <div id="plans" class="plans">
+        <div class="empty">Henüz kayıt yok. İlk planını yukarıdan ekleyebilirsin. 📅</div>
+      </div>
+    </section>
+
+    <footer>Tokur Program · Planların bu tarayıcıda saklanır.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
